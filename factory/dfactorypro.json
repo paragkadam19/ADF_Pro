@@ -1,0 +1,16 @@
+{
+	"name": "dfactorypro",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8699af1a-d738-436b-961b-a1c5c6a1e996",
+		"tenantId": "5364be01-757e-4bbe-b4f5-14cb872d39af"
+	}
+}
